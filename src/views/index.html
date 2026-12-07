@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema Automotriz | Gestión Profesional de Taller</title>
+    <!-- Enlace a la hoja de estilos principal -->
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body>
+
+    <!-- Cabecera / Navegación Principal -->
+    <header class="navbar">
+        <div class="logo">
+            <h1>Taller<span>Pro</span></h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Inicio</a></li>
+                <li><a href="visor_motor.html">Visor 3D</a></li>
+                <li><a href="cotizacion.html">Cotizador & Planes</a></li>
+                <li><a href="login.html" class="btn-login">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal / Hero Section -->
+    <main class="hero-container">
+        <section class="hero-text">
+            <h2>Gestión Inteligente y Mantenimiento Automotriz</h2>
+            <p>Diagnóstico avanzado por IA, visualización de partes de motor en 3D, control de órdenes por códigos QR y planes de pago flexibles para vehículos ligeros y medianos.</p>
+            <div class="hero-buttons">
+                <a href="registro.html" class="btn-primary">Registrar mi Vehículo</a>
+                <a href="visor_motor.html" class="btn-secondary">Explorar Visor 3D</a>
+            </div>
+        </section>
+        
+        <!-- Contenedor del Asistente IA Flotante (Estructura Base) -->
+        <div id="ai-chat-widget" class="chat-widget">
+            <div class="chat-header">
+                <span>Asistente Mecánico IA</span>
+                <button id="toggle-chat">▲</button>
+            </div>
+            <div class="chat-body" id="chat-messages">
+                <p class="ai-message">¡Hola! Soy tu asistente técnico virtual. ¿Qué problema presenta tu vehículo hoy?</p>
+            </div>
+            <div class="chat-footer">
+                <input type="text" id="chat-input" placeholder="Escribe tu consulta...">
+                <button id="send-chat">Enviar</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>&copy; 2026 Sistema Automotriz - Todos los derechos reservados.</p>
+    </footer>
+
+    <!-- Enlace al script principal del sistema -->
+    <script src="../js/app.js"></script>
+</body>
+</html>

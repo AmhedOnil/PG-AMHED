@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Administrativo | Sistema Automotriz</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+    <!-- Navegación Superior -->
+    <header class="navbar">
+        <div class="logo">
+            <h1>Taller<span>Pro</span> - Admin</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="dashboard_admin.html" class="active">Control General</a></li>
+                <li><a href="cotizacion.html">Módulo Financiero</a></li>
+                <li><a href="index.html" style="color: #ef4444;">Cerrar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenedor Principal en Grid -->
+    <div class="dashboard-layout">
+        <!-- Sidebar -->
+        <aside class="dashboard-sidebar">
+            <ul class="sidebar-menu">
+                <li><a href="#" class="active">Resumen Financiero</a></li>
+                <li><a href="cotizacion.html">Gestión de Cotizaciones</a></li>
+                <li><a href="#">Control de Personal</a></li>
+                <li><a href="#">Reportes del Sistema</a></li>
+            </ul>
+            <div style="font-size: 0.8rem; color: #64748b;">
+                <p>Perfil: Administrador</p>
+                <p>Sistema Operativo: v1.0</p>
+            </div>
+        </aside>
+
+        <!-- Contenido Central -->
+        <main class="dashboard-content">
+            <div class="dashboard-header-title">
+                <h3>Panel de Administración y Finanzas</h3>
+                <p>Supervisión de métricas, control de ingresos y viabilidad de proyectos del taller.</p>
+            </div>
+
+            <!-- Tarjetas de Estadísticas Financieras -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h4>Ingresos del Mes (BOB)</h4>
+                    <div class="stat-value">34,500 BOB</div>
+                </div>
+                <div class="stat-card">
+                    <h4>Órdenes Completadas</h4>
+                    <div class="stat-value">42 Vehículos</div>
+                </div>
+                <div class="stat-card">
+                    <h4>Planes de Pago Activos</h4>
+                    <div class="stat-value">12 Cuotas</div>
+                </div>
+            </div>
+
+            <!-- Tabla de Control de Facturación Reciente -->
+            <div class="table-container">
+                <div style="padding: 1.5rem 1.5rem 0 1.5rem;">
+                    <h4 style="color: var(--primary-color);">Últimas Facturas y Transacciones con QR</h4>
+                </div>
+                <table class="data-table" style="margin-top: 1rem;">
+                    <thead>
+                        <tr>
+                            <th>Factura #</th>
+                            <th>Cliente</th>
+                            <th>Monto Total</th>
+                            <th>Método / Cuotas</th>
+                            <th>Estado Facturación</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>#FAC-1021</td>
+                            <td>Carlos Condori</td>
+                            <td>2,450.00 BOB</td>
+                            <td>Planes de Pago (3 cuotas)</td>
+                            <td><span class="badge badge-completed">Emitida / Pagada</span></td>
+                        </tr>
+                        <tr>
+                            <td>#FAC-1022</td>
+                            <td>Ana Belén Ruiz</td>
+                            <td>850.00 BOB</td>
+                            <td>Pago QR Único</td>
+                            <td><span class="badge badge-completed">Emitida / Pagada</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/app.js"></script>
+</body>
+</html>

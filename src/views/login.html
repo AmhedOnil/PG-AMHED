@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión | Sistema Automotriz</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body style="display: flex; justify-content: center; align-items: center; height: 100vh; background-color: var(--bg-color);">
+
+    <div class="auth-card" style="background: var(--white); padding: 2.5rem; border-radius: var(--radius); box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); width: 100%; max-width: 400px; border: 1px solid #e2e8f0;">
+        <div style="text-align: center; margin-bottom: 2rem;">
+            <h2 style="color: var(--primary-color); font-size: 1.8rem;">Taller<span>Pro</span></h2>
+            <p style="color: #64748b; font-size: 0.9rem;">Acceso al Sistema de Gestión Automotriz</p>
+        </div>
+
+        <form id="login-form">
+            <div style="margin-bottom: 1.25rem;">
+                <label for="email" style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--primary-color);">Correo Electrónico</label>
+                <input type="email" id="email" required placeholder="ejemplo@correo.com" style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: var(--radius); outline: none; font-size: 0.9rem;">
+            </div>
+
+            <div style="margin-bottom: 1.5rem;">
+                <label for="password" style="display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 0.5rem; color: var(--primary-color);">Contraseña</label>
+                <input type="password" id="password" required placeholder="••••••••" style="width: 100%; padding: 0.75rem; border: 1px solid #cbd5e1; border-radius: var(--radius); outline: none; font-size: 0.9rem;">
+            </div>
+
+            <button type="submit" class="btn-primary" style="width: 100%; padding: 0.75rem; border: none; cursor: pointer; text-align: center; font-size: 0.95rem;">Ingresar al Sistema</button>
+        </form>
+
+        <div style="text-align: center; margin-top: 1.5rem; font-size: 0.85rem;">
+            <a href="#" style="color: var(--accent-color); text-decoration: none;">¿Olvidaste tu contraseña?</a>
+        </div>
+        <div style="text-align: center; margin-top: 0.75rem; font-size: 0.85rem;">
+            <p style="color: #64748b;">¿No tienes una cuenta? <a href="registro.html" style="color: var(--accent-color); text-decoration: none; font-weight: 600;">Regístrate aquí</a></p>
+        </div>
+    </div>
+
+    <script src="../js/auth.js"></script>
+</body>
+</html>

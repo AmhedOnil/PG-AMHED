@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factura Digital y Pago QR | Sistema Automotriz</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body style="background-color: var(--bg-color); padding: 2rem 1rem;">
+
+    <div style="max-width: 650px; margin: 0 auto; background: var(--white); padding: 2.5rem; border-radius: var(--radius); box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); border: 1px solid #e2e8f0;">
+        
+        <!-- Cabecera de Factura -->
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #f1f5f9; padding-bottom: 1.5rem; margin-bottom: 1.5rem;">
+            <div>
+                <h2 style="color: var(--primary-color); font-size: 1.5rem;">Taller<span>Pro</span> S.R.L.</h2>
+                <p style="font-size: 0.85rem; color: #64748b;">Servicios Mecánicos para Vehículos Ligeros y Medianos</p>
+                <p style="font-size: 0.85rem; color: #64748b;">NIT: 2049812001 | La Paz, Bolivia</p>
+            </div>
+            <div style="text-align: right;">
+                <h4 style="color: var(--accent-color); font-size: 1.2rem;">FACTURA DIGITAL</h4>
+                <p style="font-size: 0.85rem; font-weight: bold; color: var(--primary-color);" id="orden-id">N° FAC-2026-1021</p>
+                <p style="font-size: 0.8rem; color: #64748b;">Fecha: 10 de Octubre, 2026</p>
+            </div>
+        </div>
+
+        <!-- Datos del Cliente -->
+        <div style="margin-bottom: 1.5rem; font-size: 0.9rem; background: #f8fafc; padding: 1rem; border-radius: 6px;">
+            <p><strong>Cliente:</strong> Ino Amhed Condori</p>
+            <p><strong>Vehículo:</strong> Toyota RAV4 (Placa 2896-XYZ)</p>
+            <p><strong>Orden de Servicio:</strong> #ORD-2026-88</p>
+        </div>
+
+        <!-- Detalle de la Transacción -->
+        <table class="data-table" style="margin-bottom: 1.5rem; font-size: 0.85rem;">
+            <thead>
+                <tr>
+                    <th>Descripción del Servicio / Repuesto</th>
+                    <th>Cant.</th>
+                    <th>Subtotal</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Mantenimiento Sistema de Frenos y Rectificación</td>
+                    <td>1</td>
+                    <td>1,200.00 BOB</td>
+                </tr>
+                <tr>
+                    <td>Mano de Obra Especializada (Técnico Mecánico)</td>
+                    <td>1</td>
+                    <td>450.00 BOB</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- Totales -->
+        <div style="display: flex; justify-content: flex-end; margin-bottom: 2rem;">
+            <div style="width: 250px; font-size: 0.9rem;">
+                <div style="display: flex; justify-content: space-between; margin-bottom: 0.4rem;">
+                    <span>Subtotal:</span>
+                    <strong>1,650.00 BOB</strong>
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-bottom: 0.4rem;">
+                    <span>IVA (13%):</span>
+                    <strong>214.50 BOB</strong>
+                </div>
+                <div style="display: flex; justify-content: space-between; margin-top: 0.5rem; border-top: 1px solid #cbd5e1; padding-top: 0.5rem; font-size: 1.05rem;">
+                    <span>Total a Pagar:</span>
+                    <strong style="color: var(--accent-color);">1,864.50 BOB</strong>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección de Código QR de Pago -->
+        <div id="qr-display-container" style="text-align: center; border-top: 1px dashed #cbd5e1; padding-top: 1.5rem;">
+            <button id="btn-generar-qr" class="btn-primary" style="padding: 0.6rem 1.5rem; font-size: 0.9rem; border: none; cursor: pointer; margin-bottom: 1rem;">Generar Código QR de Pago</button>
+        </div>
+
+        <!-- Enlace de Retorno -->
+        <div style="text-align: center; margin-top: 2rem; font-size: 0.85rem;">
+            <a href="dashboard_cliente.html" style="color: var(--accent-color); text-decoration: none;">← Volver al Panel de Cliente</a>
+        </div>
+    </div>
+
+    <script src="../js/facturacion.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>

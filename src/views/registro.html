@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Usuario y Vehículo | Sistema Automotriz</title>
+    <link rel="stylesheet" href="../css/main.css">
+</head>
+<body style="background-color: var(--bg-color); padding: 3rem 1rem;">
+
+    <div style="max-width: 600px; margin: 0 auto; background: var(--white); padding: 2.5rem; border-radius: var(--radius); box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1); border: 1px solid #e2e8f0;">
+        <div style="text-align: center; margin-bottom: 2rem;">
+            <h2 style="color: var(--primary-color); font-size: 1.8rem;">Registro en Taller<span>Pro</span></h2>
+            <p style="color: #64748b; font-size: 0.9rem;">Cree su cuenta y registre su vehículo ligero o mediano</p>
+        </div>
+
+        <form id="register-form">
+            <fieldset style="border: 1px solid #e2e8f0; border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1.5rem;">
+                <legend style="font-weight: 600; color: var(--primary-color); padding: 0 0.5rem;">1. Datos del Propietario</legend>
+                
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; font-size: 0.85rem; margin-bottom: 0.3rem;">Nombre Completo</label>
+                    <input type="text" required style="width: 100%; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px;">
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; font-size: 0.85rem; margin-bottom: 0.3rem;">Correo Electrónico</label>
+                    <input type="email" required style="width: 100%; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px;">
+                </div>
+            </fieldset>
+
+            <fieldset style="border: 1px solid #e2e8f0; border-radius: var(--radius); padding: 1.5rem; margin-bottom: 1.5rem;">
+                <legend style="font-weight: 600; color: var(--primary-color); padding: 0 0.5rem;">2. Datos del Vehículo</legend>
+                
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; font-size: 0.85rem; margin-bottom: 0.3rem;">Tipo de Vehículo</label>
+                    <select id="tipo-vehiculo" required style="width: 100%; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px; background: white;">
+                        <option value="auto_liviano">Automóvil Liviano / Sedán</option>
+                        <option value="suv">SUV / vagoneta</option>
+                        <option value="camioneta">Camioneta / Pickup</option>
+                        <option value="camion_pesado">Camión de Alto Tonelaje (No admitido)</option>
+                        <option value="tractocamion">Tractocamión (No admitido)</option>
+                    </select>
+                </div>
+                <div style="margin-bottom: 1rem;">
+                    <label style="display: block; font-size: 0.85rem; margin-bottom: 0.3rem;">Placa o Chasis (VIN)</label>
+                    <input type="text" required placeholder="Ej. 4XYZ789" style="width: 100%; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px;">
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn-primary" style="width: 100%; padding: 0.75rem; border: none; cursor: pointer; text-align: center; font-size: 0.95rem;">Completar Registro y Generar Orden</button>
+        </form>
+
+        <div style="text-align: center; margin-top: 1.5rem; font-size: 0.85rem;">
+            <a href="index.html" style="color: var(--accent-color); text-decoration: none;">← Volver al inicio</a>
+        </div>
+    </div>
+
+    <script src="../js/auth.js"></script>
+</body>
+</html>

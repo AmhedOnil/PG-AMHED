@@ -1,0 +1,102 @@
+/* ==========================================
+   ESTILOS DEL VISOR 3D DE PARTES DEL MOTOR
+   ================================---------- */
+
+.viewer-container {
+    display: grid;
+    grid-template-columns: 1fr 350px;
+    height: calc(100vh - 70px);
+    background-color: #0b0f19; /* Fondo oscuro tecnológico ideal para render 3D */
+    color: var(--white);
+    position: relative;
+}
+
+/* Lienzo Principal 3D (WebGL / Three.js Canvas) */
+#canvas-3d-container {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+#canvas-3d-container canvas {
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+}
+
+/* Panel Lateral de Información de la Pieza */
+.viewer-sidebar {
+    background-color: rgba(15, 23, 42, 0.95);
+    border-left: 1px solid #1e293b;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    z-index: 10;
+}
+
+.viewer-title h3 {
+    font-size: 1.4rem;
+    margin-bottom: 0.5rem;
+    color: var(--white);
+}
+
+.viewer-title p {
+    font-size: 0.85rem;
+    color: #94a3b8;
+    line-height: 1.4;
+}
+
+/* Lista de Partes del Motor Seleccionables */
+.parts-list {
+    margin-top: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    max-height: 40vh;
+    overflow-y: auto;
+}
+
+.part-item {
+    background: #1e293b;
+    border: 1px solid #334155;
+    padding: 0.75rem 1rem;
+    border-radius: var(--radius);
+    cursor: pointer;
+    transition: var(--transition);
+    font-size: 0.9rem;
+}
+
+.part-item:hover,
+.part-item.active {
+    background: var(--accent-color);
+    border-color: var(--accent-hover);
+}
+
+/* Controles flotantes en pantalla 3D */
+.viewer-controls-overlay {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    display: flex;
+    gap: 0.5rem;
+    background: rgba(15, 23, 42, 0.8);
+    padding: 0.5rem;
+    border-radius: var(--radius);
+    backdrop-filter: blur(5px);
+}
+
+.control-btn {
+    background: #1e293b;
+    color: var(--white);
+    border: 1px solid #334155;
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 0.85rem;
+    transition: var(--transition);
+}
+
+.control-btn:hover {
+    background: var(--accent-color);
+}

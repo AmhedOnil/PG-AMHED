@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visor 3D de Partes del Motor | Sistema Automotriz</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/viewer3d.css">
+    <!-- Librería Three.js CDN para renderizado 3D -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+<body>
+
+    <!-- Navegación Superior -->
+    <header class="navbar" style="height: 70px;">
+        <div class="logo">
+            <h1>Taller<span>Pro</span> - Visor 3D</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="dashboard_cliente.html">Mi Panel</a></li>
+                <li><a href="visor_motor.html" class="active">Visor Motor</a></li>
+                <li><a href="cotizacion.html">Cotizar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenedor Principal del Visor 3D -->
+    <div class="viewer-container">
+        
+        <!-- Lienzo 3D -->
+        <div id="canvas-3d-container">
+            <div class="viewer-controls-overlay">
+                <button class="control-btn" onclick="location.reload()">Reiniciar Vista</button>
+            </div>
+        </div>
+
+        <!-- Panel Lateral de Información Técnica -->
+        <aside class="viewer-sidebar">
+            <div>
+                <div class="viewer-title">
+                    <h3 id="part-title">Bloque de Motor Principal</h3>
+                    <p id="part-description">Seleccione un componente en la lista inferior para visualizar su despiece técnico, fallas comunes y opciones de reparación en vehículos ligeros.</p>
+                </div>
+
+                <!-- Lista Interactiva de Componentes -->
+                <div class="parts-list">
+                    <div class="part-item active" data-name="Bloque de Motor" data-desc="Estructura central que aloja los cilindros y conductos de refrigeración. Fallas comunes: sobrecalentamiento y fugas de aceite.">
+                        1. Bloque de Cilindros
+                    </div>
+                    <div class="part-item" data-name="Sistema de Frenos y Discos" data-desc="Mecanismo de fricción para desaceleración. Fallas comunes: desgaste de pastillas y rayado de discos.">
+                        2. Sistema de Frenos
+                    </div>
+                    <div class="part-item" data-name="Bomba de Combustible" data-desc="Encargada de suministrar presión adecuada al sistema de inyección. Fallas comunes: pérdida de presión y obstrucción.">
+                        3. Bomba de Combustible
+                    </div>
+                    <div class="part-item" data-name="Alternador y Carga" data-desc="Generador eléctrico impulsado por correa. Fallas comunes: fallo de diodos y desgaste de escobillas.">
+                        4. Sistema Eléctrico (Alternador)
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 1.5rem;">
+                <a href="cotizacion.html" class="btn-primary" style="display: block; text-align: center; text-decoration: none; padding: 0.75rem;">Cotizar Reparación de esta Pieza</a>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Script de lógica Three.js -->
+    <script src="../js/viewer3d.js"></script>
+</body>
+</html>

@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Generador de Cotizaciones y Planes de Pago | Sistema Automotriz</title>
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body>
+
+    <!-- Navegación Superior -->
+    <header class="navbar">
+        <div class="logo">
+            <h1>Taller<span>Pro</span> - Cotizador</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="dashboard_cliente.html">Mi Panel</a></li>
+                <li><a href="visor_motor.html">Visor 3D</a></li>
+                <li><a href="cotizacion.html" class="active">Cotizador</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenedor Principal -->
+    <div class="dashboard-layout" style="grid-template-columns: 1fr;">
+        <main class="dashboard-content" style="max-width: 900px; margin: 0 auto; width: 100%;">
+            
+            <div class="dashboard-header-title" style="text-align: center;">
+                <h3>Módulo de Cotización y Planes de Pago</h3>
+                <p>Calcula el presupuesto de reparación para vehículos ligeros y medianos con distribución de cuotas flexibles.</p>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 2rem; margin-top: 2rem;">
+                
+                <!-- Formulario de Ingreso de Datos -->
+                <div class="stat-card" style="background: var(--white);">
+                    <h4 style="margin-bottom: 1.5rem; color: var(--primary-color);">Parámetros de Servicio</h4>
+                    
+                    <form id="form-cotizacion">
+                        <div style="margin-bottom: 1rem;">
+                            <label style="display: block; font-size: 0.85rem; margin-bottom: 0.3rem; font-weight: 600;">Costo Estimado de Repuestos (BOB)</label>
+                            <input type="number" id="costo-repuestos" value="1200" min="0" step="50" style="width: 100%; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px;">
+                        </div>
+
+                        <div style="margin-bottom: 1rem;">
+                            <label style="display: block; font-size: 0.85rem; margin-bottom: 0.3rem; font-weight: 600;">Costo de Mano de Obra (BOB)</label>
+                            <input type="number" id="costo-mano-obra" value="450" min="0" step="50" style="width: 100%; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px;">
+                        </div>
+
+                        <div style="margin-bottom: 1.5rem;">
+                            <label style="display: block; font-size: 0.85rem; margin-bottom: 0.3rem; font-weight: 600;">Seleccionar Plan de Pagos (Cuotas)</label>
+                            <select id="numero-cuotas" style="width: 100%; padding: 0.6rem; border: 1px solid #cbd5e1; border-radius: 6px; background: white;">
+                                <option value="1">Pago Único al Contado</option>
+                                <option value="2">Plan de 2 Cuotas (50% / 50%)</option>
+                                <option value="3">Plan de 3 Cuotas Flexibles</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="btn-primary" style="width: 100%; padding: 0.75rem; border: none; cursor: pointer; text-align: center;">Calcular Presupuesto</button>
+                    </form>
+                </div>
+
+                <!-- Resultados del Cálculo -->
+                <div class="stat-card" style="background: #f8fafc; border: 1px solid #cbd5e1; display: flex; flex-direction: column; justify-content: space-between;">
+                    <div>
+                        <h4 style="margin-bottom: 1.5rem; color: var(--primary-color);">Desglose del Presupuesto</h4>
+                        
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem; font-size: 0.9rem;">
+                            <span style="color: #64748b;">Subtotal:</span>
+                            <strong id="res-subtotal">1650.00 BOB</strong>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 0.75rem; font-size: 0.9rem;">
+                            <span style="color: #64748b;">Impuestos (IVA 13%):</span>
+                            <strong id="res-iva">214.50 BOB</strong>
+                        </div>
+                        <hr style="border: none; border-top: 1px solid #cbd5e1; margin: 1rem 0;">
+                        <div style="display: flex; justify-content: space-between; margin-bottom: 1rem; font-size: 1.1rem;">
+                            <span style="color: var(--primary-color); font-weight: bold;">Total General:</span>
+                            <strong id="res-total" style="color: var(--accent-color);">1864.50 BOB</strong>
+                        </div>
+                        <div style="background: #e2e8f0; padding: 0.75rem; border-radius: 6px; text-align: center;">
+                            <span style="font-size: 0.8rem; color: #475569; display: block;">Modalidad de Pago Asignada:</span>
+                            <strong id="res-plan-pagos" style="font-size: 0.95rem; color: var(--primary-color);">1 cuota de 1864.50 BOB</strong>
+                        </div>
+                    </div>
+
+                    <div style="margin-top: 1.5rem;">
+                        <a href="factura.html" class="btn-secondary" style="display: block; text-align: center; text-decoration: none; padding: 0.75rem; background: var(--primary-color); color: white; border: none;">Emitir Factura y Ver QR</a>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="../js/cotizador.js"></script>
+    <script src="../js/app.js"></script>
+</body>
+</html>
